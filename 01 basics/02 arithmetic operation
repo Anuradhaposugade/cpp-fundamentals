@@ -1,0 +1,21 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int a,b,add,sub,mul,div,remainder;
+cout<<"Enter First number:";
+cin>>a;
+cout<<"Enter Second number:";
+cin>>b;
+add=a+b;
+cout<<"Adittion is:"<<add;
+sub=a-b;
+cout<<"Substraction is:"<<sub;
+mul=a*b;
+cout<<"multiplication is:"<<mul;
+div=a/b;
+cout<<"division is:"<<div;
+remainder=a%b;
+cout<<"Remainder is:"<<remainder;
+return 0;
+}
