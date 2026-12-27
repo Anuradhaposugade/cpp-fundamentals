@@ -1,0 +1,13 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int l,b,area;
+cout<<"Enter a length of Rectangle:";
+cin>>l;
+cout<<"Enter a breadth of Rectangle:";
+cin>>b;
+area=l*b;
+cout<<"Area of Rectangle:"<<area;
+return 0;
+}
