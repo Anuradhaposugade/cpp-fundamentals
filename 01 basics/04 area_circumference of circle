@@ -1,0 +1,14 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+double r,area,circumference;
+const double pi=3.14;
+cout<<"Enter area of Circle:";
+cin>>r;
+area=pi*r*r;
+cout<<"Area of Circle:"<<area<<endl;
+circumference=2*pi*r;
+cout<<"Circumference of Circle:"<<circumference<<endl;
+return 0;
+}
