@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int age;
+float marks;
+cout<<"Enter age:";
+cin>>age;
+cout<<"Enter marks:";
+cin>>marks;
+if(age>=18 && marks>=60)
+{
+cout<<"Eligible For Admission!";
+}
+else
+{
+cout<<"Not Eligible For Admission!";
+}
+return 0;
+}
