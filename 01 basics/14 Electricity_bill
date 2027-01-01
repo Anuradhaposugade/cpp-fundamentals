@@ -1,0 +1,24 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int bill,unit;
+cout<<"Enter Unit of Electricity Bill:";
+cin>>unit;
+if(unit<=100)
+{
+bill=unit*5;
+cout<<"Electricity bill is:"<<bill;
+}
+else if(unit<=200)
+{
+bill=unit*7;
+cout<<"Electricity bill is:"<<bill;
+}
+else
+{
+bill=unit*10;
+cout<<"Electricity bill is:"<<bill;
+}
+return 0;
+}
