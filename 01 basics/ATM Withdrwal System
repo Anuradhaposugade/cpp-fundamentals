@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double ac, wa;
+
+    cout << "Enter Account Balance: ";
+    cin >> ac;
+
+    cout << "Enter Withdrawal Amount: ";
+    cin >> wa;
+
+    if(wa > ac)
+    {
+        cout << "Insufficient Balance";
+    }
+    else if(wa <= 0)
+    {
+        cout << "Enter a valid amount";
+    }
+    else if((int)wa % 100 != 0)
+    {
+        cout << "Enter Amount in Multiples of 100";
+    }
+    else
+    {
+        cout << "Withdrawal Successful";
+        cout << "\nRemaining Balance: " << ac - wa;
+    }
+
+    return 0;
+}
